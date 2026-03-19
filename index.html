@@ -172,7 +172,6 @@
                 controls: false,    
                 form: false,        
                 advanced: false,
-                // ¡AQUÍ ESTÁ LA MAGIA DEL BORDE INVISIBLE! (stroke blanco y width 0)
                 background: { fill: "#ffffff", stroke: "#ffffff", width: 0, opacity: 1 },
                 stars: {
                     show: true,
@@ -187,7 +186,6 @@
                 constellations: {
                     names: false, 
                     lines: true, 
-                    // ¡CONSTELACIONES BIEN GRUESAS (4.5)!
                     lineStyle: { stroke: "#000000", width: 4.5, opacity: 1 } 
                 },
                 mw: { show: false }, 
@@ -195,8 +193,8 @@
                     graticule: { 
                         show: true, 
                         stroke: "#000000", 
-                        // ¡RED DEL MUNDO BIEN FINA (0.3)!
-                        width: 0.3, 
+                        // ¡ACÁ ESTÁ EL AJUSTE! Ni muy fina ni muy gruesa (0.7)
+                        width: 1.0, 
                         opacity: 1,
                         lon: {pos: []}, 
                         lat: {pos: []}  
